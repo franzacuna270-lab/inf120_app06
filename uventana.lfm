@@ -1,0 +1,69 @@
+object Form1: TForm1
+  Left = 1115
+  Height = 437
+  Top = 183
+  Width = 594
+  Caption = 'Form1'
+  ClientHeight = 437
+  ClientWidth = 594
+  DesignTimePPI = 120
+  Menu = MainMenu1
+  LCLVersion = '4.8.0.0'
+  object Memo1: TMemo
+    Left = 0
+    Height = 377
+    Top = 0
+    Width = 592
+    Lines.Strings = (
+      'Memo1'
+    )
+    TabOrder = 0
+  end
+  object MainMenu1: TMainMenu
+    Left = 536
+    Top = 16
+    object MenuItem1: TMenuItem
+      Caption = 'Archivo'
+      object MenuItem3: TMenuItem
+        Caption = 'Nuevo'
+        OnClick = MenuItem3Click
+      end
+      object MenuItem4: TMenuItem
+        Caption = 'Abrir'
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'Guardar'
+      end
+      object MenuItem6: TMenuItem
+        Caption = 'Guardar como'
+      end
+    end
+    object MenuItem2: TMenuItem
+      Caption = 'Editar'
+      object MenuItem7: TMenuItem
+        Caption = 'Contar palabras'
+        OnClick = MenuItem7Click
+      end
+      object MenuItem8: TMenuItem
+        Caption = 'Contar parrafos'
+      end
+      object MenuItem9: TMenuItem
+        Caption = 'Buscar palabra'
+      end
+      object MenuItem10: TMenuItem
+        Caption = 'Remplazar palabra'
+      end
+      object MenuItem11: TMenuItem
+        Caption = 'Mezclar archivos'
+      end
+    end
+  end
+  object OpenDialog1: TOpenDialog
+    Left = 536
+    Top = 120
+  end
+  object SaveDialog1: TSaveDialog
+    Left = 536
+    Top = 200
+  end
+end
